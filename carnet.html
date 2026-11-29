@@ -5,74 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Carnet · Jonathan Godwin Bakeloula</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@300;400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root { --bg: #F7F5F0; --text: #1A1820; --dim: #5C5950; --rule: #D9D4C8; --accent: #5B7A6D; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0F0E13; --text: #E8E6E1; --dim: #9D9A93; --rule: #2A2832; --accent: #9FBFB2; }
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { background: var(--bg); color: var(--text); font-family: 'Source Serif 4', serif; font-weight: 300; line-height: 1.75; -webkit-font-smoothing: antialiased; }
-  a { color: var(--accent); text-decoration: none; }
-  .idx { font-family: 'IBM Plex Mono', monospace; color: var(--accent); }
-  .cursor { color: var(--accent); animation: blink 1.1s steps(2) infinite; }
-  @keyframes blink { 50% { opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } html { scroll-behavior: auto; } }
-
-  nav { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--rule); }
-  nav .in { max-width: 680px; margin: 0 auto; padding: 18px 24px; display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--dim); }
-  nav a:hover { color: var(--accent); }
-
-  main { max-width: 680px; margin: 0 auto; padding: 0 24px; }
-  header { padding: 96px 0 48px; }
-  header .prompt { font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--accent); margin-bottom: 20px; }
-  h1 { font-weight: 400; font-size: clamp(32px, 5.5vw, 46px); line-height: 1.15; letter-spacing: -.01em; }
-  h1 em { font-style: italic; color: var(--accent); }
-  header p { margin-top: 22px; font-size: 17px; color: var(--dim); }
-
-  .toc { border-top: 1px solid var(--rule); margin-bottom: 24px; }
-  .toc a { display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); color: var(--text); font-size: 17px; }
-  .toc a:hover { color: var(--accent); }
-  .toc .idx { font-size: 12px; padding-top: 4px; }
-
-  article { padding: 64px 0 0; }
-  article .eb { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin-bottom: 14px; }
-  article h2 { font-weight: 500; font-size: clamp(24px, 4vw, 32px); line-height: 1.2; margin-bottom: 28px; }
-  article h3 { font-weight: 600; font-size: 18px; margin: 34px 0 12px; }
-  article p { font-size: 17px; margin-bottom: 18px; }
-  article p.lede { font-style: italic; color: var(--dim); border-left: 2px solid var(--accent); padding-left: 20px; margin-bottom: 28px; }
-  article strong { font-weight: 600; }
-  article .question { font-style: italic; color: var(--accent); }
-
-  .top { text-align: center; padding: 72px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; }
-  footer { max-width: 680px; margin: 48px auto 0; padding: 24px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--dim); }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav><div class="in">
-  <a href="index.html"><span class="idx">[ 0 ]</span> ← Retour au profil</a>
-  <span><span class="idx">[ 5 ]</span> Carnet</span>
-</div></nav>
+<nav><div class="in"><a href="index.html">← Profil</a><a href="#identite">Identité</a><a href="#incertitude">Décision</a><a href="#capitalisme">Contradiction</a></div></nav>
 
-<main>
+<header><h1>Car<b>net</b></h1></header>
 
-<header>
-  <div class="prompt">$ cat carnet.md<span class="cursor">_</span></div>
-  <h1>Des questions que je <em>creuse</em>, pas toujours que je résous.</h1>
-  <p>Quelques textes et interrogations sur l'identité, la décision sous incertitude, et ce qu'une génération critique du capitalisme reproduit sans le voir. Rien de définitif : des points d'étape dans une réflexion en cours.</p>
-</header>
+<div class="w"><div class="toc">
+  <a href="#identite"><b>[01]</b>Appropriation critique d'une identité plurielle</a>
+  <a href="#incertitude"><b>[02]</b>Nos outils de décision face à l'incertain</a>
+  <a href="#capitalisme"><b>[03]</b>Une génération critique qui s'ignore</a>
+</div></div>
 
-<div class="toc">
-  <a href="#identite"><span class="idx">[ 01 ]</span>Appropriation critique d'une identité plurielle</a>
-  <a href="#incertitude"><span class="idx">[ 02 ]</span>Nos outils de décision face à l'incertain</a>
-  <a href="#capitalisme"><span class="idx">[ 03 ]</span>Une génération critique qui s'ignore</a>
-</div>
-
-<article id="identite">
-  <div class="eb">[ 01 ] · Identité</div>
+<article id="identite"><div class="w">
+  <div class="eb">[01] · Identité</div>
   <h2>Appropriation critique d'une identité plurielle</h2>
   <p class="lede">Suis-je d'abord congolais avant d'être chrétien, ou est-ce l'inverse ? J'ai longtemps considéré cette question comme centrale ; je la trouve aujourd'hui maladroite.</p>
   <p>Elle a une origine nette : le christianisme, élément majeur de l'héritage colonial, et le besoin de s'en défaire pour penser le développement de l'Afrique à l'africaine. Mais la frontière entre valeurs religieuses et valeurs nationales est poreuse : dans un environnement où la religion est constitutive de la culture, l'une façonne l'autre, et inversement.</p>
@@ -85,10 +34,10 @@
   <h3>L'objection que je ne rejette pas</h3>
   <p>On pourrait m'objecter que l'appropriation critique est une posture confortable pour qui vit en diaspora : garder les bénéfices de la modernité occidentale tout en se donnant une virginité critique. L'objection est sérieuse, je la reconnais. Mais le rejet radical, poussé jusqu'au bout, est lui-même impraticable : personne ne vit selon ses propres termes, pas même ceux qui le prônent.</p>
   <p>La vraie question n'est donc pas de choisir entre le confort de la critique et la pureté du rejet, mais d'assumer une position pragmatique qui reconnaît ses propres limites.</p>
-</article>
+</div></article>
 
-<article id="incertitude">
-  <div class="eb">[ 02 ] · Décision · Question ouverte</div>
+<article id="incertitude"><div class="w">
+  <div class="eb">[02] · Décision · Question ouverte</div>
   <h2>Nos outils de décision face à l'incertain</h2>
   <p class="lede">2008, 2019, la guerre russo-ukrainienne : l'incertitude structurelle de notre époque rend-elle obsolètes nos outils de prise de décision ?</p>
   <p>La plupart de ces outils (analyse de données historiques, modélisation prédictive) et les métiers qui s'y rattachent (data science, analyse prédictive, business intelligence) reposent sur un principe implicite : <span class="question">le futur ressemble au passé suffisamment pour qu'on puisse l'anticiper à partir de lui.</span> Cette hypothèse tient de moins en moins.</p>
@@ -96,25 +45,20 @@
   <p><strong>Faut-il remettre en question ces outils</strong>, ou seulement la confiance qu'on leur accorde dans des contextes où ils n'ont jamais été conçus pour fonctionner ?</p>
   <p><strong>Si une refonte est nécessaire</strong>, comment repenser la prise de décision dans les entreprises, les gouvernements, les institutions, pour intégrer l'incertitude structurelle plutôt que de l'occulter derrière un intervalle de confiance ?</p>
   <p>Je n'ai pas de réponse arrêtée. C'est une question que je veux creuser davantage, probablement à la croisée de ce que j'apprends en statistique et de ce que je vois se jouer dans les métiers de la décision.</p>
-</article>
+</div></article>
 
-<article id="capitalisme">
-  <div class="eb">[ 03 ] · Contradiction · Question ouverte</div>
+<article id="capitalisme"><div class="w">
+  <div class="eb">[03] · Contradiction · Question ouverte</div>
   <h2>Une génération critique qui s'ignore</h2>
   <p class="lede">Comment une génération qui se perçoit comme critique du capitalisme en reproduit intérieurement les logiques les plus avancées, et pourquoi elle ne le voit pas ?</p>
   <p>C'est une question que je n'ai pas encore développée en profondeur, mais qui me semble féconde. L'hypothèse de départ : la critique du capitalisme la plus visible aujourd'hui (sur le travail, la consommation, l'attention) coexiste souvent avec des comportements qui en intériorisent les logiques les plus poussées : optimisation permanente de soi, compétition pour la visibilité, marchandisation de l'authenticité.</p>
   <p>Ce n'est pas une accusation d'hypocrisie ; ce serait trop simple, et probablement faux. C'est plus une question sur les <strong>angles morts</strong> : pourquoi certaines logiques sont plus visibles à critiquer (la publicité, la grande entreprise) que d'autres, plus diffuses, qu'on a fini par confondre avec sa propre subjectivité.</p>
   <p>Question ouverte, à suivre.</p>
-</article>
+</div></article>
 
-<div class="top"><a href="#">↑ Haut de page</a></div>
+<div class="up"><a href="#">↑ Haut de page</a></div>
 
-</main>
-
-<footer>
-  <span>dernière entrée : juin 2026</span>
-  <span>bakeloulajg@gmail.com</span>
-</footer>
+<footer>© 2026 Jonathan Godwin Bakeloula</footer>
 
 </body>
 </html>
