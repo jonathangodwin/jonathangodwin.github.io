@@ -1,0 +1,113 @@
+# Jonathan Godwin
+
+**Étudiant ingénieur en Informatique & Statistiques — 4e année**
+Villeneuve‑d’Ascq (59650), France
+(+33) 7 69 88 01 64 · [bakeloulajg@gmail.com](mailto:bakeloulajg@gmail.com)
+Site : [www.jonathangodwin.github.io](http://www.jonathangodwin.github.io)
+Disponibilité : Avril 2026
+
+---
+
+## **À PROPOS**
+
+Étudiant ingénieur avec un solide socle algorithmique et une forte culture de conception logicielle. Passionné par l’innovation et la création de systèmes complexes, j’ai conduit des projets techniques et entrepreneuriaux depuis la stratégie et l’architecture jusqu’au backend en production. Mes expériences en Junior-Entreprise et en entrepreneuriat me permettent de transformer des idées en solutions concrètes et fiables.
+
+---
+
+## **COMPÉTENCES TECHNIQUES**
+
+### **Algorithmique & Optimisation**
+
+* Graphes : tri topologique, flot maximum (Dinic)
+* Recherche opérationnelle : programmation linéaire, contraintes, programmation dynamique
+* Ordonnancement, combinatoire
+
+### **Génie Logiciel & Architecture**
+
+* POO avancée, architecture modulaire, parsing
+* Systèmes experts, moteurs de décision
+* DAO, tests unitaires, build automatisé (Ant)
+* Docker, Git (GitHub / GitLab)
+
+### **Data & Pipelines**
+
+* Pipelines Python / SQL, ingestion et transformation de données
+* Embeddings + similarité (cosinus, métrique de Gower)
+* ACP implémentée from scratch
+* Visualisation interactive (Plotly.js)
+
+### **Langages**
+
+C · Java · Python · JavaScript · PHP · SQL
+
+---
+
+## **PROJETS MAJEURS**
+
+### **Moteur d’ordonnancement (Java)**
+
+* Architecture modulaire pour gérer contraintes multiples (précédence, disjonction, temps)
+* Tri topologique optimisé
+* Conception POO avancée pour extensibilité
+
+### **Système Expert / Moteur de décision (Java / JavaFX)**
+
+* Moteur d’inférence avec parser personnalisé pour règles et faits
+* Interface JavaFX ergonomique
+* Tests unitaires et documentation automatisée
+
+### **Système hybride Règle + Embedding (Java / PostgreSQL)**
+
+* Fusion logique métier et analyse sémantique (embeddings Hugging Face)
+* Normalisation et persistance vectorielle via DAO
+* Backend en production pour la partie serveur
+
+---
+
+## **PROJETS COMPLÉMENTAIRES**
+
+* **Algorithmes de graphes (C)** : structures de données, Dinic pour flot maximum
+* **Pipeline Data + ACP (Python / SQL)** : ingestion CSV, transformation, stockage SQL, ACP from scratch
+* **Visualisation énergétique (JavaScript / Plotly)** : interface dynamique pour consommation électrique/gaz (2011–2023)
+
+---
+
+## **EXPÉRIENCES PROFESSIONNELLES**
+
+### **Étudiant-Entrepreneur — Statut National Étudiant-Entrepreneur (SNEE)**
+
+* Élaboration de business plan et stratégie long terme
+* Développement backend : Express.js + PostgreSQL, architecture produit
+* Coordination du projet : découpage, priorisation, déploiement
+
+### **Développeur Backend — Junior-Entreprise (PULCE Conseil)**
+
+* Stack Laravel (PHP), développement backend pour clients
+* Déploiement sur Railway, planification des phases projet
+
+### **Équipier Polyvalent — McDonald’s / Popeyes**
+
+* Travail en parallèle des études (18h/sem)
+* Gestion service client, rigueur et travail d’équipe sous pression
+
+---
+
+## **FORMATION**
+
+**Polytech Lille — Diplôme Ingénieur Informatique & Statistiques** · 2024–2027 (4e année)
+
+**Université de Caen Normandie — Licence Informatique (L1 & L2)** · 2022–2024
+
+**Baccalauréat — Mention Très Bien** · 2022
+
+---
+
+## **LANGUES**
+
+Français : langue maternelle · Anglais : B2 · Espagnol : B1
+
+---
+
+## **CENTRES D’INTÉRÊT**
+
+Course à pied · Piano & guitare · Poésie
