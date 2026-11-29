@@ -5,181 +5,117 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jonathan Godwin Bakeloula</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,500;1,8..60,400&family=IBM+Plex+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #F7F5F0;
-    --text: #1A1820;
-    --dim: #5C5950;
-    --rule: #D9D4C8;
-    --accent: #5B7A6D;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0F0E13; --text: #E8E6E1; --dim: #9D9A93; --rule: #2A2832; --accent: #9FBFB2; }
-  }
-
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'IBM Plex Sans', sans-serif;
-    font-weight: 300;
-    line-height: 1.7;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: inherit; text-decoration: none; }
-  .mono, .idx { font-family: 'IBM Plex Mono', monospace; }
-  .idx { color: var(--accent); }
-
-  .cursor { color: var(--accent); animation: blink 1.1s steps(2) infinite; }
-  @keyframes blink { 50% { opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } html { scroll-behavior: auto; } }
-
-  nav {
-    position: sticky; top: 0; z-index: 10;
-    background: var(--bg);
-    border-bottom: 1px solid var(--rule);
-  }
-  nav .in {
-    max-width: 680px; margin: 0 auto; padding: 18px 24px;
-    display: flex; justify-content: space-between; align-items: center; gap: 16px;
-    font-family: 'IBM Plex Mono', monospace; font-size: 12px;
-  }
-  nav .links { display: flex; gap: 22px; }
-  nav .links a { color: var(--dim); transition: color .2s; }
-  nav .links a:hover { color: var(--accent); }
-  @media (max-width: 560px) { nav .links a:not(:last-child) { display: none; } }
-
-  main { max-width: 680px; margin: 0 auto; padding: 0 24px; }
-  section { padding: 72px 0 0; }
-
-  .label {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
-    color: var(--accent); margin-bottom: 28px;
-  }
-  .label .idx { margin-right: 8px; }
-
-  /* hero */
-  .hero { padding-top: 96px; }
-  .hero .prompt { font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--accent); margin-bottom: 20px; }
-  h1 {
-    font-family: 'Source Serif 4', serif; font-weight: 400;
-    font-size: clamp(34px, 6vw, 52px); line-height: 1.1; letter-spacing: -.01em;
-  }
-  h1 em { font-style: italic; color: var(--accent); }
-  .hero p { margin-top: 24px; color: var(--dim); font-size: 17px; max-width: 560px; }
-  .hero p b { color: var(--text); font-weight: 400; }
-
-  /* text */
-  .prose p { font-size: 16.5px; color: var(--dim); margin-bottom: 18px; }
-  .prose b { color: var(--text); font-weight: 400; }
-  .prose a, .contact a { border-bottom: 1px solid var(--accent); color: var(--accent); }
-
-  /* rows */
-  .row {
-    display: grid; grid-template-columns: 110px 1fr; gap: 24px;
-    padding: 22px 0; border-top: 1px solid var(--rule);
-  }
-  .row:last-child { border-bottom: 1px solid var(--rule); }
-  .row .when { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--dim); padding-top: 4px; }
-  .row h3 { font-family: 'Source Serif 4', serif; font-weight: 500; font-size: 18px; line-height: 1.3; }
-  .row p { font-size: 14.5px; color: var(--dim); margin-top: 6px; }
-  .row .stk { font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--accent); margin-top: 8px; display: block; }
-  @media (max-width: 560px) { .row { grid-template-columns: 1fr; gap: 4px; } }
-
-  .contact { font-family: 'IBM Plex Mono', monospace; font-size: 14px; line-height: 2.1; }
-  .contact span { color: var(--dim); display: inline-block; width: 110px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
-
-  footer {
-    max-width: 680px; margin: 96px auto 0; padding: 24px;
-    border-top: 1px solid var(--rule);
-    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
-    font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--dim);
-  }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <nav><div class="in">
-  <a href="#" class="name"><span class="idx">[ 0 ]</span> J. G. Bakeloula<span class="cursor">_</span></a>
-  <div class="links">
-    <a href="#profil"><span class="idx">[ 1 ]</span> Profil</a>
-    <a href="#experience"><span class="idx">[ 2 ]</span> Expérience</a>
-    <a href="#formation"><span class="idx">[ 3 ]</span> Formation</a>
-  </div>
+  <a href="#profil">Profil</a><a href="#recherche">Recherche</a><a href="#projets">Projets</a><a href="#formation">Formation</a><a href="#competences">Compétences</a><a href="carnet.html">Carnet</a><a href="#contact">Contact</a>
 </div></nav>
+
+<header>
+  <h1>Jonathan Godwin <b>Bakeloula</b></h1>
+  <div class="role">Étudiant-ingénieur<i>|</i>Deep learning pour l'imagerie médicale</div>
+  <div class="where">Polytech Lille, Informatique, Statistiques &amp; IA | UPM Madrid | Madrid, Espagne</div>
+  <div class="links"><a href="mailto:bakeloulajg@gmail.com">bakeloulajg@gmail.com</a><span>|</span><a href="https://www.linkedin.com/in/jonathan-godwin-bakeloula/" target="_blank" rel="noopener">LinkedIn</a></div>
+</header>
 
 <main>
 
-<section class="hero">
-  <div class="prompt">$ whoami<span class="cursor">_</span></div>
-  <h1>Construire à l'intersection des maths, du code et de l'<em>impact réel</em>.</h1>
-  <p><b>Jonathan Godwin Bakeloula</b>, étudiant-ingénieur en Data Engineering &amp; IA à Polytech Lille. En stage de recherche à Inria Lille (équipe DEFROST), sur la modélisation générative appliquée à l'imagerie médicale.</p>
+<section id="profil">
+  <h2><span>Pro</span>fil</h2>
+  <p>Étudiant-ingénieur en dernière année (informatique, statistiques et IA), spécialisé en deep learning pour l'imagerie médicale 3D. Expérience de recherche en entraînement et débogage de modèles génératifs (VAE conditionnel, PyTorch, MONAI) et en analyse de ce qu'un modèle a appris : analyse de l'espace latent, identification de facteurs de confusion, évaluation rigoureuse. À l'aise avec les pipelines HPC (GPU, SLURM).</p>
 </section>
 
-<section id="profil">
-  <div class="label"><span class="idx">[ 1 ]</span>Profil</div>
-  <div class="prose">
-    <p>Je travaille sur l'apprentissage de représentations appliqué à l'imagerie médicale : générer des modèles anatomiques synthétiques de la prostate pour la simulation chirurgicale de biopsie et brachythérapie.</p>
-    <p>En dehors du code et des maths, je m'intéresse à la décision sous incertitude, à l'identité et à la stratégie.</p>
-    <p><b>Outils :</b> Python, PyTorch, R, Java / Java EE, SQL &amp; NoSQL, Git, Docker.</p>
+<section id="recherche">
+  <h2><span>Rec</span>herche</h2>
+  <div class="it">
+    <div class="top"><h3>Stage de recherche</h3><em>Lille, France</em></div>
+    <div class="top"><span class="org">Inria Lille, équipe DEFROST</span><em>mai - juillet 2026</em></div>
+    <div class="sub">Modélisation générative conditionnelle de fantômes 3D de prostate (PI-CAI, 1 500 patients, NIfTI) · PyTorch, MONAI</div>
+    <ul>
+      <li>Diagnostic d'un effondrement postérieur de l'espace latent d'un β-VAE ; pivot proposé et validé vers un VAE conditionnel utilisant des variables cliniques, résolu avec Free Bits KL et un décodeur auxiliaire (ratio de diversité de forme de 0,22 à 0,95)</li>
+      <li>Caractérisation de l'espace latent par ACP : corrélation de chaque dimension avec des grandeurs cliniques et géométriques, réduction de 64 à ~20 dimensions informatives, identification des facteurs de confusion dominants</li>
+      <li>Suite d'évaluation quantitative (Dice 0,92, HD95 &lt; 1 voxel, distance de Wasserstein) avec validation croisée stratifiée à 5 plis, exécutée sur le cluster HPC Inria CLEPS (GPU H100, SLURM)</li>
+      <li><b>Travail intégré à un chapitre du manuscrit de thèse d'un membre de l'équipe</b></li>
+    </ul>
   </div>
 </section>
 
-<section id="experience">
-  <div class="label"><span class="idx">[ 2 ]</span>Expérience</div>
-  <div>
-    <div class="row">
-      <div class="when">2026 · en cours</div>
-      <div>
-        <h3>Stage de recherche · Inria Lille, équipe DEFROST</h3>
-        <p>Modélisation générative pour l'imagerie médicale. Diagnostic d'un échec de désentrelacement (β-VAE), pivot vers un CVAE conditionnel. Dice 0,894 sur 1500 patients (PI-CAI).</p>
-        <span class="stk">PyTorch · MONAI</span>
-      </div>
-    </div>
+<section id="projets">
+  <h2><span>Pro</span>jets</h2>
+  <div class="it">
+    <div class="top"><h3>Vision 3D et perception BEV (autoformation)</h3><em>2026</em></div>
+    <div class="sub">Python, NumPy · Code public : Vision 3D Camera</div>
+    <ul>
+      <li>Géométrie de caméra (projection, rétroprojection, extrinsèques, parallaxe), testée par allers-retours monde-caméra et validation de la perte de profondeur</li>
+      <li>Lift-Splat-Shoot (LSS) simplifié : distribution de profondeur discrète, projection vers un nuage de points 3D, splat sur une grille BEV, validé par conservation de la masse</li>
+    </ul>
+  </div>
+  <div class="it">
+    <div class="top"><h3>Architecture logicielle (solidar_tool, CKOALA)</h3><em>2026</em></div>
+    <div class="sub">Java EE, UML, JPA, JUnit</div>
+    <ul>
+      <li>Conception logicielle structurée (UML, persistance JPA, Javadoc), tests unitaires et d'intégration atteignant 92 % de couverture sur CKOALA (JUnit 5, JaCoCo)</li>
+    </ul>
   </div>
 </section>
 
 <section id="formation">
-  <div class="label"><span class="idx">[ 3 ]</span>Formation</div>
-  <div>
-    <div class="row">
-      <div class="when">2024 – 2027</div>
-      <div><h3>Polytech Lille</h3><p>Diplôme d'ingénieur, Data Engineering &amp; IA (ISIA)</p></div>
-    </div>
-    <div class="row">
-      <div class="when">2022 – 2024</div>
-      <div><h3>Université de Caen Normandie</h3><p>Licence Informatique · Top 5 % de la promotion</p></div>
-    </div>
-    <div class="row">
-      <div class="when">2024</div>
-      <div><h3>MIT 6.S191</h3><p>Introduction to Deep Learning, en autodidacte</p></div>
-    </div>
+  <h2><span>For</span>mation</h2>
+  <div class="it">
+    <div class="top"><h3>Diplôme d'ingénieur (équivalent Master)</h3><em>Lille, France</em></div>
+    <div class="top"><span class="org">Polytech Lille</span><em>2024 - 2027</em></div>
+    <div class="sub">Informatique, Statistiques et IA, parcours ML : inférence statistique, deep learning, régression pénalisée, séries temporelles</div>
+  </div>
+  <div class="it">
+    <div class="top"><h3>Semestre Erasmus</h3><em>Madrid, Espagne</em></div>
+    <div class="top"><span class="org">Universidad Politécnica de Madrid (UPM)</span><em>septembre 2026 - janvier 2027</em></div>
+    <div class="sub">Génie logiciel pour le deep learning ; apprentissage automatique massivement parallèle</div>
+  </div>
+  <div class="it">
+    <div class="top"><h3>Licence d'Informatique</h3><em>Caen, France</em></div>
+    <div class="top"><span class="org">Université de Caen Normandie</span><em>2022 - 2024</em></div>
+    <div class="sub">Top 5 % de la promotion · algorithmique, algèbre linéaire, programmation orientée objet</div>
+  </div>
+  <div class="it">
+    <div class="top"><h3>Introduction to Deep Learning (MIT 6.S191)</h3><em>Autodidacte</em></div>
+    <div class="top"><span class="org">Massachusetts Institute of Technology</span><em>2025</em></div>
+    <div class="sub">CNN, RNN, modèles génératifs</div>
   </div>
 </section>
 
-<section id="contact">
-  <div class="label"><span class="idx">[ 4 ]</span>Contact</div>
-  <div class="contact">
-    <div><span>email</span><a href="mailto:bakeloulajg@gmail.com">bakeloulajg@gmail.com</a></div>
-    <div><span>linkedin</span><a href="https://www.linkedin.com/in/jonathan-godwin-bakeloula/" target="_blank" rel="noopener">jonathan-godwin-bakeloula</a></div>
+<section id="competences">
+  <h2><span>Com</span>pétences</h2>
+  <div class="sk">
+    <b>IA générative &amp; ML</b><span>VAE conditionnel, β-VAE, β-TCVAE, Free Bits KL, diagnostic et résolution de l'effondrement latent, ACP et analyse des dimensions latentes, deep learning</span>
+    <b>Évaluation &amp; statistiques</b><span>Dice, HD95, distance de Wasserstein, validation croisée, régression Lasso, sélection de variables</span>
+    <b>Frameworks &amp; outils</b><span>PyTorch, MONAI, scikit-learn, NumPy, pandas, Gradio, Plotly, Matplotlib</span>
+    <b>HPC &amp; GPU</b><span>SLURM, GPU H100 (cluster Inria CLEPS) ; initiation à Spark pour le calcul distribué</span>
+    <b>Imagerie médicale 3D</b><span>Génération et évaluation de volumes NIfTI 3D</span>
+    <b>Génie logiciel</b><span>Python, Java, C, SQL, UML, JUnit, Git, Linux</span>
+    <b>Langues</b><span>Français (natif), anglais (TOEIC B2), espagnol (B1 oral / B2 lecture)</span>
   </div>
 </section>
 
 <section id="carnet">
-  <div class="label"><span class="idx">[ 5 ]</span>Carnet</div>
-  <div class="prose"><p>Des questions que je creuse, sur l'identité, la décision sous incertitude et le capitalisme. <a href="carnet.html">Lire le carnet →</a></p></div>
+  <h2><span>Car</span>net</h2>
+  <div class="toc">
+    <a href="carnet.html#identite"><b>[01]</b>Appropriation critique d'une identité plurielle</a>
+    <a href="carnet.html#incertitude"><b>[02]</b>Nos outils de décision face à l'incertain</a>
+    <a href="carnet.html#capitalisme"><b>[03]</b>Une génération critique qui s'ignore</a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2><span>Con</span>tact</h2>
+  <p><a href="mailto:bakeloulajg@gmail.com">bakeloulajg@gmail.com</a> | <a href="https://www.linkedin.com/in/jonathan-godwin-bakeloula/" target="_blank" rel="noopener">LinkedIn</a></p>
 </section>
 
 </main>
 
-<footer>
-  <span>dernière mise à jour : juin 2026</span>
-  <span>© 2026 Jonathan Godwin Bakeloula</span>
-</footer>
+<footer>© 2026 Jonathan Godwin Bakeloula</footer>
 
 </body>
 </html>
