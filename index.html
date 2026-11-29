@@ -3,60 +3,130 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Carnet · Jonathan Godwin Bakeloula</title>
+<title>Jonathan Godwin Bakeloula</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav><div class="in"><a href="index.html">← Profil</a><a href="#identite">Identité</a><a href="#incertitude">Décision</a><a href="#capitalisme">Contradiction</a></div></nav>
+<nav><div class="in">
+  <a href="#profil">Profil</a><a href="#recherche">Recherche</a><a href="#projets">Projets</a><a href="#formation">Formation</a><a href="#competences">Compétences</a><a href="carnet.html">Carnet</a><a href="#contact">Contact</a>
+</div></nav>
 
-<header><h1>Car<b>net</b></h1></header>
+<header>
+  <h1>Jonathan Godwin <b>Bakeloula</b></h1>
+  <div class="role">Étudiant-ingénieur<i>|</i>Biologie computationnelle, ML et calcul quantique</div>
+  <div class="where">Polytech Lille, Informatique, Statistiques &amp; IA | UPM Madrid | Madrid, Espagne</div>
+  <div class="links"><a href="mailto:bakeloulajg@gmail.com">bakeloulajg@gmail.com</a><span>|</span><a href="https://www.linkedin.com/in/jonathan-godwin-bakeloula/" target="_blank" rel="noopener">LinkedIn</a></div>
+</header>
 
-<div class="w"><div class="toc">
-  <a href="#identite"><b>[01]</b>Appropriation critique d'une identité plurielle</a>
-  <a href="#incertitude"><b>[02]</b>Nos outils de décision face à l'incertain</a>
-  <a href="#capitalisme"><b>[03]</b>Une génération critique qui s'ignore</a>
-</div></div>
+<main>
 
-<article id="identite"><div class="w">
-  <div class="eb">[01] · Identité</div>
-  <h2>Appropriation critique d'une identité plurielle</h2>
-  <p class="lede">Suis-je d'abord congolais avant d'être chrétien, ou est-ce l'inverse ? J'ai longtemps considéré cette question comme centrale ; je la trouve aujourd'hui maladroite.</p>
-  <p>Elle a une origine nette : le christianisme, élément majeur de l'héritage colonial, et le besoin de s'en défaire pour penser le développement de l'Afrique à l'africaine. Mais la frontière entre valeurs religieuses et valeurs nationales est poreuse : dans un environnement où la religion est constitutive de la culture, l'une façonne l'autre, et inversement.</p>
-  <h3>L'échec du rejet total</h3>
-  <p>Si je rejette le christianisme parce qu'il est colonial, je dois rejeter aussi le français dans lequel je formule ce rejet. Alors l'État congolais lui-même, qui n'existe que par la carte coloniale. Alors l'école, la médecine moderne, les infrastructures. Au bout de ce raisonnement, il ne reste rien, ou plutôt il reste la fiction d'une pureté pré-coloniale qui n'a jamais existé.</p>
-  <p>Le panafricanisme appliqué à la lettre conduit à une vision idéalisée et simplifiée de l'identité africaine, qui occulte sa complexité historique.</p>
-  <h3>L'appropriation critique comme alternative</h3>
-  <p>Ce qui compte n'est peut-être pas de rejeter totalement l'héritage colonial, mais d'apprendre à composer avec : construire une identité qui jongle entre traditions et modernité, sans en ignorer les phases douloureuses. Amin Maalouf le dit autrement dans <em>Identités meurtrières</em> : l'identité est faite d'appartenances multiples.</p>
-  <p>Une appropriation critique de ma religion, par exemple, signifie reconnaître qu'elle m'a été transmise dans un cadre colonial violent, tout en voyant qu'elle a depuis été réappropriée, métissée par des générations de Congolais qui l'ont habitée de significations qui ne sont plus celles des missionnaires. Je peux la pratiquer en connaissant son histoire, sans choisir entre adhésion naïve et rejet total : <strong>débinariser</strong> l'appartenance.</p>
-  <h3>L'objection que je ne rejette pas</h3>
-  <p>On pourrait m'objecter que l'appropriation critique est une posture confortable pour qui vit en diaspora : garder les bénéfices de la modernité occidentale tout en se donnant une virginité critique. L'objection est sérieuse, je la reconnais. Mais le rejet radical, poussé jusqu'au bout, est lui-même impraticable : personne ne vit selon ses propres termes, pas même ceux qui le prônent.</p>
-  <p>La vraie question n'est donc pas de choisir entre le confort de la critique et la pureté du rejet, mais d'assumer une position pragmatique qui reconnaît ses propres limites.</p>
-</div></article>
+<section id="profil">
+  <h2><span>Pro</span>fil</h2>
+  <p>Étudiant-ingénieur en dernière année (informatique, statistiques et IA), orienté vers la biologie computationnelle, avec le machine learning et, à terme, les méthodes de calcul quantique comme leviers. Expérience de recherche en deep learning pour l'imagerie médicale 3D : entraînement et débogage de modèles génératifs (VAE conditionnel, PyTorch, MONAI), analyse de l'espace latent, identification de facteurs de confusion, évaluation rigoureuse. À l'aise avec les pipelines HPC (GPU, SLURM).</p>
+</section>
 
-<article id="incertitude"><div class="w">
-  <div class="eb">[02] · Décision · Question ouverte</div>
-  <h2>Nos outils de décision face à l'incertain</h2>
-  <p class="lede">2008, 2019, la guerre russo-ukrainienne : l'incertitude structurelle de notre époque rend-elle obsolètes nos outils de prise de décision ?</p>
-  <p>La plupart de ces outils (analyse de données historiques, modélisation prédictive) et les métiers qui s'y rattachent (data science, analyse prédictive, business intelligence) reposent sur un principe implicite : <span class="question">le futur ressemble au passé suffisamment pour qu'on puisse l'anticiper à partir de lui.</span> Cette hypothèse tient de moins en moins.</p>
-  <p>Deux questions me semblent rester ouvertes, sans réponse simple :</p>
-  <p><strong>Faut-il remettre en question ces outils</strong>, ou seulement la confiance qu'on leur accorde dans des contextes où ils n'ont jamais été conçus pour fonctionner ?</p>
-  <p><strong>Si une refonte est nécessaire</strong>, comment repenser la prise de décision dans les entreprises, les gouvernements, les institutions, pour intégrer l'incertitude structurelle plutôt que de l'occulter derrière un intervalle de confiance ?</p>
-  <p>Je n'ai pas de réponse arrêtée. C'est une question que je veux creuser davantage, probablement à la croisée de ce que j'apprends en statistique et de ce que je vois se jouer dans les métiers de la décision.</p>
-</div></article>
+<section id="recherche">
+  <h2><span>Rec</span>herche</h2>
+  <div class="it">
+    <div class="top"><h3>Stage de recherche</h3><em>Lille, France</em></div>
+    <div class="top"><span class="org">Inria Lille, équipe DEFROST</span><em>mai - juillet 2026</em></div>
+    <div class="sub">Modélisation générative conditionnelle de fantômes 3D de prostate (PI-CAI, 1 500 patients, NIfTI) · PyTorch, MONAI</div>
+    <ul>
+      <li>Diagnostic d'un effondrement postérieur de l'espace latent d'un β-VAE ; pivot proposé et validé vers un VAE conditionnel utilisant des variables cliniques, résolu avec Free Bits KL et un décodeur auxiliaire (ratio de diversité de forme de 0,22 à 0,95)</li>
+      <li>Caractérisation de l'espace latent par ACP : corrélation de chaque dimension avec des grandeurs cliniques et géométriques, réduction de 64 à ~20 dimensions informatives, identification des facteurs de confusion dominants</li>
+      <li>Suite d'évaluation quantitative (Dice 0,92, HD95 &lt; 1 voxel, distance de Wasserstein) avec validation croisée stratifiée à 5 plis, exécutée sur le cluster HPC Inria CLEPS (GPU H100, SLURM)</li>
+      <li><b>Travail intégré à un chapitre du manuscrit de thèse d'un membre de l'équipe</b></li>
+    </ul>
+  </div>
+</section>
 
-<article id="capitalisme"><div class="w">
-  <div class="eb">[03] · Contradiction · Question ouverte</div>
-  <h2>Une génération critique qui s'ignore</h2>
-  <p class="lede">Comment une génération qui se perçoit comme critique du capitalisme en reproduit intérieurement les logiques les plus avancées, et pourquoi elle ne le voit pas ?</p>
-  <p>C'est une question que je n'ai pas encore développée en profondeur, mais qui me semble féconde. L'hypothèse de départ : la critique du capitalisme la plus visible aujourd'hui (sur le travail, la consommation, l'attention) coexiste souvent avec des comportements qui en intériorisent les logiques les plus poussées : optimisation permanente de soi, compétition pour la visibilité, marchandisation de l'authenticité.</p>
-  <p>Ce n'est pas une accusation d'hypocrisie ; ce serait trop simple, et probablement faux. C'est plus une question sur les <strong>angles morts</strong> : pourquoi certaines logiques sont plus visibles à critiquer (la publicité, la grande entreprise) que d'autres, plus diffuses, qu'on a fini par confondre avec sa propre subjectivité.</p>
-  <p>Question ouverte, à suivre.</p>
-</div></article>
+<section id="projets">
+  <h2><span>Pro</span>jets</h2>
+  <div class="it">
+    <div class="top"><h3>QAOA pour la sélection de portefeuille</h3><em>27 - 29 novembre 2026</em></div>
+    <div class="top"><span class="org">Hackathon Quantum Madrid by Entangle Tech Hub</span><em>Madrid, Espagne</em></div>
+    <div class="sub">Calcul quantique, QAOA, optimisation combinatoire</div>
+    <ul>
+      <li>Implémentation du QAOA sur un problème de sélection de portefeuille discret : choisir K actifs parmi N sous contrainte de budget</li>
+      <li>Comparaison avec une résolution exhaustive (brute force) : ratio entre la solution obtenue et la solution exacte</li>
+      <li>Analyse de la propagation du bruit au niveau des qubits et de son effet sur l'optimisation</li>
+    </ul>
+  </div>
+  <div class="it">
+    <div class="top"><h3>Vision 3D et perception BEV (autoformation)</h3><em>2026</em></div>
+    <div class="sub">Python, NumPy · Code public : Vision 3D Camera</div>
+    <ul>
+      <li>Géométrie de caméra (projection, rétroprojection, extrinsèques, parallaxe), testée par allers-retours monde-caméra et validation de la perte de profondeur</li>
+      <li>Lift-Splat-Shoot (LSS) simplifié : distribution de profondeur discrète, projection vers un nuage de points 3D, splat sur une grille BEV, validé par conservation de la masse</li>
+    </ul>
+  </div>
+  <div class="it">
+    <div class="top"><h3>Moindres carrés et conditionnement numérique</h3><em>2026</em></div>
+    <div class="sub">C++17, Eigen</div>
+    <ul>
+      <li>Implémentation de trois solveurs : équations normales (factorisation de Cholesky), QR par réflexions de Householder et substitutions triangulaires, écrits à la main, comparés à la SVD d'Eigen</li>
+      <li>Matrices 100 × 50 à conditionnement imposé, de 1 à 10<sup>15</sup>, construites à partir de valeurs singulières en progression géométrique et de facteurs orthonormaux aléatoires</li>
+      <li>Mesure de l'erreur relative sur 20 tirages par conditionnement, avec détection de l'échec de Cholesky quand AᵀA perd sa définie positivité numérique</li>
+      <li><b>Résultat :</b> les équations normales perdent environ 2 log₂ κ bits et échouent au-delà de κ ≈ 10⁸ ; QR et SVD n'en perdent qu'environ log₂ κ et restent exploitables jusqu'à κ = 10¹⁵ (environ 8 et 3 bits corrects), avec un léger avantage pour QR</li>
+    </ul>
+    <figure><img src="fig_bits.png" alt="Bits corrects de la solution en fonction du conditionnement κ pour les équations normales, QR et SVD" loading="lazy"><figcaption>Précision de la solution en fonction du conditionnement</figcaption></figure>
+  </div>
+  <div class="it">
+    <div class="top"><h3>Semestre Erasmus</h3><em>Madrid, Espagne</em></div>
+    <div class="top"><span class="org">Universidad Politécnica de Madrid (UPM)</span><em>septembre 2026 - janvier 2027</em></div>
+    <div class="sub">Génie logiciel pour le deep learning ; apprentissage automatique massivement parallèle ; traitement du langage naturel (NLP) ; analyse statistique de données</div>
+  </div>
+  <div class="it">
+    <div class="top"><h3>Licence d'Informatique</h3><em>Caen, France</em></div>
+    <div class="top"><span class="org">Université de Caen Normandie</span><em>2022 - 2024</em></div>
+    <div class="sub">Top 5 % de la promotion · algorithmique, algèbre linéaire, programmation orientée objet</div>
+  </div>
+</section>
 
-<div class="up"><a href="#">↑ Haut de page</a></div>
+<section id="autres">
+  <h2><span>Aut</span>res expériences</h2>
+  <div class="it">
+    <div class="top"><h3>Développeur backend (Projet Junior Entreprise)</h3><em>2025 - 2026</em></div>
+    <div class="sub">Pulce · API Laravel (PHP), schéma PostgreSQL, intégration Stripe</div>
+  </div>
+  <div class="it">
+    <div class="top"><h3>Cofondateur et développeur mobile</h3><em>2024 - 2025</em></div>
+    <div class="sub">Altertroc (Statut National Étudiant Entrepreneur) · du produit au déploiement sur l'App Store, avec Ibrahim Drabo</div>
+  </div>
+</section>
+
+<section id="competences">
+  <h2><span>Com</span>pétences</h2>
+  <div class="sk">
+    <b>IA générative &amp; ML</b><span>VAE conditionnel, β-VAE, β-TCVAE, Free Bits KL, diagnostic et résolution de l'effondrement latent, ACP et analyse des dimensions latentes, deep learning</span>
+    <b>Évaluation &amp; statistiques</b><span>Dice, HD95, distance de Wasserstein, validation croisée, régression Lasso, sélection de variables</span>
+    <b>Frameworks &amp; outils</b><span>PyTorch, MONAI, scikit-learn, NumPy, pandas, Gradio, Plotly, Matplotlib</span>
+    <b>HPC &amp; GPU</b><span>SLURM, GPU H100 (cluster Inria CLEPS) ; initiation à Spark pour le calcul distribué</span>
+    <b>Calcul quantique</b><span>QAOA, optimisation combinatoire, analyse du bruit sur les qubits</span>
+    <b>Imagerie médicale 3D</b><span>Génération et évaluation de volumes NIfTI 3D</span>
+    <b>Génie logiciel</b><span>Python, Java, C, C++, SQL, UML, JUnit, Git, Linux</span>
+    <b>Langues</b><span>Français (natif), anglais (TOEIC B2), espagnol (B1 oral / B2 lecture)</span>
+  </div>
+</section>
+
+<section id="carnet">
+  <h2><span>Car</span>net</h2>
+  <div class="toc">
+    <a href="carnet.html#identite"><b>[01]</b>Appropriation critique d'une identité plurielle</a>
+    <a href="carnet.html#incertitude"><b>[02]</b>Nos outils de décision face à l'incertain</a>
+    <a href="carnet.html#capitalisme"><b>[03]</b>Une génération critique qui s'ignore</a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2><span>Con</span>tact</h2>
+  <p><a href="mailto:bakeloulajg@gmail.com">bakeloulajg@gmail.com</a> | <a href="https://www.linkedin.com/in/jonathan-godwin-bakeloula/" target="_blank" rel="noopener">LinkedIn</a></p>
+</section>
+
+</main>
 
 <footer>© 2026 Jonathan Godwin Bakeloula</footer>
 
